@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 430 680" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#F3F3F3" height="680" width="430"></rect>
+<!-- Landcover & Parks -->
+<rect fill="#D3EFDA" height="86" opacity="0.85" rx="6" width="110" x="20" y="44"></rect>
+<rect fill="#EAF6ED" height="94" opacity="0.8" rx="6" width="120" x="290" y="48"></rect>
+<rect fill="#FDF2DC" height="100" opacity="0.8" rx="6" width="96" x="24" y="360"></rect>
+<!-- Water -->
+<path d="M0 560 Q 140 535 260 570 T 430 550 V680 H0 Z" fill="#CDDEFF"></path>
+<path d="M0 560 Q 140 535 260 570 T 430 550" fill="none" stroke="#A9C9FF" stroke-width="4"></path>
+<!-- Buildings -->
+<rect fill="#E8E8E8" height="74" rx="4" stroke="#DDDDDD" stroke-width="1" width="118" x="150" y="56"></rect>
+<rect fill="#E8E8E8" height="116" rx="6" stroke="#DDDDDD" stroke-width="1" width="134" x="148" y="212"></rect>
+<rect fill="#E8E8E8" height="92" rx="4" stroke="#DDDDDD" stroke-width="1" width="96" x="24" y="208"></rect>
+<rect fill="#E8E8E8" height="108" rx="4" stroke="#DDDDDD" stroke-width="1" width="104" x="304" y="216"></rect>
+<!-- Minor Road Casing & Fill -->
+<path d="M0 186 H430 M0 378 H430 M136 0 V580 M292 0 V580" fill="none" stroke="#DDDDDD" stroke-width="12"></path>
+<path d="M0 186 H430 M0 378 H430 M136 0 V580 M292 0 V580" fill="none" stroke="#FFFFFF" stroke-width="9"></path>
+<!-- Primary & Secondary Roads -->
+<path d="M0 378 Q 215 362 430 386" fill="none" stroke="#FFD688" stroke-width="9"></path>
+<path d="M136 0 V580" fill="none" stroke="#FBE5B6" stroke-width="8"></path>
+<!-- Active Walking Route (User at 215,430 -> Road at 215,378 -> 292,378 -> 292,186 -> Member at 292,160) -->
+<path d="M 215 430 L 215 376 L 292 378 L 292 186 L 274 186" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"></path>
+<path d="M 215 430 L 215 376 L 292 378 L 292 186 L 274 186" fill="none" stroke="#276EF1" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path>
+<!-- Arabic-first Map Labels with White Halo -->
+
+
+
+
+</svg>

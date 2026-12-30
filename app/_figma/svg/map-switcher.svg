@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 430 600" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#F3F3F3" height="600" width="430"></rect>
+<rect fill="#D3EFDA" height="86" opacity="0.85" rx="6" width="110" x="20" y="34"></rect>
+<rect fill="#EAF6ED" height="94" opacity="0.8" rx="6" width="120" x="290" y="42"></rect>
+<rect fill="#FDF2DC" height="100" opacity="0.8" rx="6" width="96" x="24" y="320"></rect>
+<path d="M0 490 Q 140 465 260 500 T 430 480 V600 H0 Z" fill="#CDDEFF"></path>
+<path d="M0 156 H430 M0 328 H430 M136 0 V510 M292 0 V510" fill="none" stroke="#FFFFFF" stroke-width="8"></path>
+<path d="M0 328 Q 215 312 430 336" fill="none" stroke="#FFD688" stroke-width="8"></path>
+</svg>

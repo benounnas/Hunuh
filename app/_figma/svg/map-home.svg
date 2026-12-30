@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 430 420" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#F3F3F3" height="420" width="430"></rect>
+<!-- Landcover & Parks -->
+<rect fill="#D3EFDA" height="76" opacity="0.85" rx="6" width="110" x="20" y="24"></rect>
+<rect fill="#EAF6ED" height="84" opacity="0.8" rx="6" width="120" x="290" y="28"></rect>
+<rect fill="#FDF2DC" height="90" opacity="0.8" rx="6" width="96" x="24" y="220"></rect>
+<!-- Water -->
+<path d="M0 340 Q 140 315 260 350 T 430 330 V420 H0 Z" fill="#CDDEFF"></path>
+<path d="M0 340 Q 140 315 260 350 T 430 330" fill="none" stroke="#A9C9FF" stroke-width="4"></path>
+<!-- Buildings -->
+<rect fill="#E8E8E8" height="64" rx="4" stroke="#DDDDDD" stroke-width="1" width="118" x="150" y="36"></rect>
+<rect fill="#E8E8E8" height="96" rx="6" stroke="#DDDDDD" stroke-width="1" width="134" x="148" y="132"></rect>
+<rect fill="#E8E8E8" height="72" rx="4" stroke="#DDDDDD" stroke-width="1" width="96" x="24" y="128"></rect>
+<rect fill="#E8E8E8" height="88" rx="4" stroke="#DDDDDD" stroke-width="1" width="104" x="304" y="136"></rect>
+<!-- Minor Road Casing & Fill -->
+<path d="M0 116 H430 M0 248 H430 M136 0 V360 M292 0 V360" fill="none" stroke="#DDDDDD" stroke-width="10"></path>
+<path d="M0 116 H430 M0 248 H430 M136 0 V360 M292 0 V360" fill="none" stroke="#FFFFFF" stroke-width="8"></path>
+<!-- Primary & Secondary Roads -->
+<path d="M0 248 Q 215 232 430 256" fill="none" stroke="#FFD688" stroke-width="8"></path>
+<path d="M136 0 V360" fill="none" stroke="#FBE5B6" stroke-width="7"></path>
+<!-- Motorway -->
+<path d="M0 18 Q 215 8 430 22" fill="none" stroke="#F6BC2F" stroke-width="6"></path>
+<!-- Arabic-first Map Labels with White Halo -->
+
+
+
+
+</svg>

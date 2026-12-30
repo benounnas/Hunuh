@@ -1,0 +1,25 @@
+name: hunah
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+      args:
+        USER_ID: "1000"
+        GROUP_ID: "1000"
+    volumes:
+      - .:/app
+      - composer-cache:/home/app/.composer/cache
+    working_dir: /app
+    ports:
+      - "8060:8060"
+    tty: true
+    environment:
+      APP_ENV: local
+      APP_URL: ${APP_URL:-http://localhost:8060}
+      COMPOSER_PROCESS_TIMEOUT: "900"
+    command: ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8060", "--no-reload"]
+
+volumes:
+  composer-cache:

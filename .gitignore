@@ -1,0 +1,58 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+keystore.env
+google-services.json
+*firebase*service*.json
+peers.json
+*.mbtiles
+
+# Laravel
+backend/vendor/
+backend/bootstrap/cache/*.php
+backend/node_modules/
+backend/public/build/
+backend/public/hot
+backend/storage/logs/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/*.key
+backend/database/database.sqlite
+backend/.phpunit.result.cache
+backend/.phpunit.cache
+
+# Expo / app
+app/node_modules/
+app/.expo/
+app/android/
+app/ios/
+app/dist/
+app/web-build/
+app/credentials/
+
+# Deploy secrets and data
+deploy/.env
+deploy/backups/
+deploy/secrets/
+deploy/wireguard/peers.json
+deploy/livekit.yaml
+deploy/tiles/data/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+build/
+dist/
+.expo/
+.gradle/
+
+# OS/editor
+.DS_Store
+*.log

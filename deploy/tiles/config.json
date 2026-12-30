@@ -1,0 +1,34 @@
+{
+  "options": {
+    "paths": {
+      "root": "",
+      "fonts": "fonts",
+      "sprites": "sprites",
+      "icons": "icons",
+      "styles": "styles",
+      "mbtiles": "data",
+      "pmtiles": "data",
+      "files": "files"
+    },
+    "allowedHosts": "tiles.example.com",
+    "serveAllFonts": false,
+    "serveAllStyles": false,
+    "serveStaticMaps": false,
+    "frontPage": false
+  },
+  "styles": {
+    "hunah": {
+      "style": "hunah/style.json",
+      "serve_rendered": false
+    },
+    "hunah-hijaz": {
+      "style": "hunah-hijaz/style.json",
+      "serve_rendered": false
+    }
+  },
+  "data": {
+    "openmaptiles": {
+      "mbtiles": "hunah.mbtiles"
+    }
+  }
+}

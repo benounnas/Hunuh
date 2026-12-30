@@ -1,0 +1,14 @@
+port: 7880
+bind_addresses:
+  - ""
+redis:
+  address: redis:6379
+keys:
+  replace-livekit-key: replace-with-a-long-random-secret
+rtc:
+  tcp_port: 7881
+  port_range_start: 7882
+  port_range_end: 7882
+  use_external_ip: true
+logging:
+  level: info
